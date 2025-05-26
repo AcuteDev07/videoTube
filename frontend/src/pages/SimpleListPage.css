@@ -1,0 +1,25 @@
+.list-page { max-width: 1200px; }
+
+.list-header {
+  display: flex; align-items: center;
+  justify-content: space-between; margin-bottom: 24px;
+}
+.list-title { font-size: 22px; font-weight: 700; }
+.list-count { font-size: 14px; color: var(--text-muted); }
+
+.list-action-btn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: var(--radius);
+  background: var(--bg-tertiary); border: 1px solid var(--border);
+  color: var(--text-secondary); font-size: 13px; cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.list-action-btn:hover { background: #3a3a3a; color: #ff6b6b; }
+
+.list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px 16px;
+}
+
+.list-empty { color: var(--text-muted); padding: 48px 0; font-size: 15px; }

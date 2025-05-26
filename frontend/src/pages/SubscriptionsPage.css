@@ -1,0 +1,24 @@
+.subs-channel-strip {
+  display: flex; gap: 10px; flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.subs-channel-pill {
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 14px; border-radius: 20px;
+  background: var(--bg-secondary); border: 1px solid var(--border);
+  color: var(--text-primary); font-size: 13px;
+  transition: border-color 0.15s;
+}
+.subs-channel-pill:hover,
+.subs-channel-pill.active { border-color: var(--text-primary); }
+.subs-channel-pill img,
+.subs-avatar-fb {
+  width: 26px; height: 26px; border-radius: 50%;
+  object-fit: cover;
+}
+.subs-avatar-fb {
+  background: var(--accent); color: #fff;
+  display: flex; align-items: center;
+  justify-content: center; font-weight: 600; font-size: 12px;
+}
+.subs-feed-heading { font-size: 16px; font-weight: 600; margin-bottom: 16px; }
